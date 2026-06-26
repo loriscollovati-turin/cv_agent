@@ -1,0 +1,181 @@
+================================================================================
+PROFILO PROFESSIONALE — DATA E AI ENGINEER JUNIOR
+================================================================================
+
+Il candidato si definisce un Data e AI Engineer Junior, classe 1992, con un
+percorso formativo multidisciplinare (Matematica, Sociologia quantitativa,
+ricerca accademica) confluito nel mondo del Data Engineering e dell'Intelligenza
+Artificiale. Ha sviluppato competenze tecniche solide in ambienti cloud, pipeline
+ETL, orchestrazione dei dati e machine learning, e sta completando la propria
+formazione in ambito AI Engineering.
+
+--------------------------------------------------------------------------------
+ESPERIENZA PROFESSIONALE
+--------------------------------------------------------------------------------
+
+[Aprile 2026 – Attuale] — Data e AI Engineer | Power Reply
+Il candidato lavora attivamente su diversi progetti di aggiornamento e
+modernizzazione di data platform per aziende del comparto energetico.
+In questo contesto utilizza quotidianamente:
+- Apache Airflow (orchestrazione e scheduling di pipeline dati)
+- PySpark (elaborazione distribuita di grandi volumi di dati)
+- Google Cloud Platform / GCP (infrastruttura cloud, BigQuery, storage, deploy)
+- Amazon Web Services / AWS (storage S3, Athena, RedShift e altri servizi)
+
+[Febbraio 2026 – Marzo 2026] — Data Engineer | VLC2
+Il candidato ha avviato il proprio percorso professionale nel ruolo di Data
+Engineer presso VLC2, acquisendo competenze pratiche nelle principali tecnologie
+del settore.
+
+Ha approfondito Python con la libreria Pandas per la manipolazione di dati di
+piccola dimensione, e Apache Spark per dataset di grandi dimensioni, incluso
+l'utilizzo di Spark su piattaforma Databricks per la creazione di cluster di
+analisi su cloud.
+
+Ha costruito e implementato pipeline ETL con tecnologie Apache (Airflow, Spark,
+Flink, Kafka), con attenzione alla manutenibilità, scalabilità e qualità del dato.
+
+Ha acquisito esperienza con i principali cloud provider AWS e GCP, utilizzandoli
+per storage, gestione dei dati, deploy di servizi (RedShift, BigQuery, Databricks),
+sviluppando familiarità con la gestione delle risorse infrastrutturali e le logiche
+di scalabilità distribuita.
+
+Progetto principale: "Noleggio Veicoli"
+- Pulizia e manipolazione di dati CSV/JSON provenienti dallo storico aziendale
+- Creazione di endpoint per l'interazione esterna con il microservizio
+- Scrittura, testing e ottimizzazione di query
+- Architettura con due layer paralleli:
+    * Speed Layer: microservizio real-time per gestione prenotazioni con Data Lake
+    * Batch Layer: processo automatizzato per export su Data Warehouse e statistiche
+
+[Febbraio 2019 – Dicembre 2019] — Ricercatore | Università degli Studi di Torino
+Borsa di ricerca in CPS (Coordinatori: Sandro Busso e Antonella Meo),
+cofinanziata dal Comune di Torino. Obiettivo: analisi dell'impatto del Reddito
+di Cittadinanza con metodo mix (quantitativo + qualitativo).
+- Raccolta dati in collaborazione con istituzioni comunali e regionali
+- Pulizia, unione e analisi statistica dei dati con linguaggio R
+- Presentazioni periodiche al team e alla commissione politiche pubbliche
+  in Consiglio Comunale a Torino
+
+--------------------------------------------------------------------------------
+FORMAZIONE SCOLASTICA
+--------------------------------------------------------------------------------
+
+[2015 – 2017] — Laurea Magistrale in Sociologia
+Università degli Studi di Torino
+Specializzazione in metodologia quantitativa della ricerca sociale, statistica
+e sociologia economica. Tirocinio curriculare nel progetto europeo EXCEPT
+(University of Duisburg-Essen): ricerca quantitativa su esclusione sociale e
+povertà dei giovani adulti.
+
+[2011 – 2015] — Laurea Triennale in Matematica
+Università degli Studi di Torino
+Focus sulla matematica applicata, modellizzazione dei processi sociali,
+informatica di base (C), probabilità e statistica.
+Tesi: teoria di Barabasi applicata alla network analysis.
+
+--------------------------------------------------------------------------------
+CORSI DI FORMAZIONE E CERTIFICAZIONI
+--------------------------------------------------------------------------------
+
+[In corso] — Corso AI Engineer | Donner – Udemy
+Il candidato ha completato il modulo di Machine Learning e sta avanzando nel
+percorso AI Engineer del corso Donner su Udemy. Ha studiato e applicato i
+seguenti argomenti, fino al modulo delle SDK OpenAI:
+
+  MACHINE LEARNING — COMPLETATO:
+  - Fondamenti di ML: differenza tra programmazione tradizionale e modelli
+    che apprendono dai dati; regressione algebrica e lineare
+  - Reti neurali artificiali: dal singolo neurone alle reti a singolo strato,
+    implementazione pratica in Python
+  - Deep Learning supervisionato: reti neurali dense e convoluzionali (CNN)
+    per classificazione di immagini; costruzione e test su dataset reali
+  - Reti neurali ricorrenti (RNN): predizione di serie temporali;
+    architetture avanzate LSTM e GRU
+  - Apprendimento non supervisionato: K-means clustering, DBSCAN,
+    riduzione della dimensionalità con PCA
+  - Reinforcement Learning: concetti di agente, ambiente, ricompensa e
+    politica; training di agenti virtuali (CartPole, LunarLander)
+    con librerie Gym e Stable-Baselines3
+
+  AI GENERATIVA E LLM — IN CORSO (fino a SDK OpenAI):
+  - Introduzione ai Large Language Model (LLM) e architettura GPT:
+    comprensione del funzionamento e dei casi d'uso
+  - API e SDK OpenAI: creazione di applicazioni personalizzate tramite
+    le API di OpenAI; integrazione in Python
+  - Modelli locali: interfacciamento con ambienti locali tramite Ollama
+
+[Settembre 2025 – Novembre 2025] — Tecniche di Programmazione Java | FormaReTe
+Programmazione a oggetti, database relazionali, SQL.
+Progetto autonomo: sistema di ticketing per eventi musicali in Java puro,
+con architettura modulare (Model / Service / Main), principi OOP e clean code.
+
+--------------------------------------------------------------------------------
+COMPETENZE TECNICHE
+--------------------------------------------------------------------------------
+
+Data Engineering & Processing:
+  Python, Pandas, Apache Spark / PySpark, Spark SQL, Databricks,
+  Apache Airflow, Apache Kafka, Apache Flink, Apache NiFi,
+  Implementazione pipeline ETL, Docker
+
+Cloud:
+  GCP (Google Cloud Platform, BigQuery, storage, deploy)
+  AWS (S3, Athena, RedShift)
+
+Database:
+  MySQL, PostgreSQL, Parquet, MongoDB, Data Warehouse
+
+Back-end & API:
+  Java, API con Spark
+
+IDE & Tools:
+  VS Code, PyCharm, IntelliJ
+  Git, GitHub, DBeaver, pgAdmin, Postman
+
+Linguaggi statistici:
+  R (analisi statistica, data cleaning, statistiche descrittive)
+  C (basi universitarie)
+
+Intelligenza Artificiale / Machine Learning:
+  [Completato] Machine Learning:
+    Regressione lineare, reti neurali artificiali, Deep Learning,
+    CNN (reti convoluzionali) per classificazione immagini,
+    RNN / LSTM / GRU per serie temporali,
+    K-means, DBSCAN, PCA (apprendimento non supervisionato),
+    Reinforcement Learning (Gym, Stable-Baselines3, CartPole, LunarLander)
+  [In corso] AI Engineering — fino a SDK OpenAI:
+    LLM e architettura GPT (teoria e casi d'uso),
+    OpenAI API / SDK (integrazione Python, creazione applicazioni),
+    Modelli locali con Ollama
+
+--------------------------------------------------------------------------------
+SOFT SKILLS
+--------------------------------------------------------------------------------
+
+- Lavoro in team
+- Problem solving
+- Gestione del tempo
+- Proattività
+- Attitudine al lavoro autonomo
+- Capacità di presentazione e comunicazione dei risultati (esperienza accademica)
+- Approccio multidisciplinare (background in matematica, scienze sociali e IT)
+
+--------------------------------------------------------------------------------
+LINGUE STRANIERE
+--------------------------------------------------------------------------------
+
+Inglese: livello B1 (intermedio)
+
+--------------------------------------------------------------------------------
+NOTE PER IL MODELLO LLM
+--------------------------------------------------------------------------------
+
+Il candidato ha un profilo ibrido e in rapida evoluzione: parte da una base
+accademica in matematica e sociologia quantitativa, ha sviluppato competenze
+di data engineering in ambienti aziendali reali (cloud, ETL, orchestrazione),
+e sta attivamente ampliando le proprie competenze verso l'AI Engineering.
+È adatto a ruoli di Data Engineer Junior, AI Engineer Junior o profili ibridi
+in team che lavorano su pipeline dati, cloud infrastructure e applicazioni AI.
+
+================================================================================
